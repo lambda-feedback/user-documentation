@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://lambda-feedback.github.io/user-documentation/user_eval_function_docs/compareExpressions/">
       
       
-        <link rel="prev" href="../GCSEenglish/">
+        <link rel="prev" href="../shortTextAnswer/">
       
       
-        <link rel="next" href="../comparePhysicalQuantities/">
+        <link rel="next" href="../buckinghamPiTheorem/">
       
       
       <link rel="icon" href="../../assets/favicon.png">
@@ -2078,6 +2078,69 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../comparePhysicalQuantities/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    comparePhysicalQuantities
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../symbolicEqual/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    symbolicEqual
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shortTextAnswer/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    shortTextAnswer
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -2603,6 +2666,15 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#entering-vectors-as-3i2j6k" class="md-nav__link">
+    <span class="md-ellipsis">
+      Entering vectors as 3i+2j+6k
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#using-constant-and-function-assumptions" class="md-nav__link">
     <span class="md-ellipsis">
       Using constant and function assumptions
@@ -2730,69 +2802,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../comparePhysicalQuantities/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    comparePhysicalQuantities
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../shortTextAnswer/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    shortTextAnswer
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../arraySymbolicEqual/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    arraySymbolicEqual
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../buckinghamPiTheorem/" class="md-nav__link">
         
   
@@ -2835,11 +2844,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../symbolicEqual/" class="md-nav__link">
+      <a href="../arraySymbolicEqual/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    symbolicEqual
+    arraySymbolicEqual
   </span>
   
 
@@ -3427,11 +3436,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dev_eval_function_docs/shortTextAnswer/" class="md-nav__link">
+      <a href="../../dev_eval_function_docs/symbolicEqual/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    shortTextAnswer
+    symbolicEqual
   </span>
   
 
@@ -3448,11 +3457,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dev_eval_function_docs/arraySymbolicEqual/" class="md-nav__link">
+      <a href="../../dev_eval_function_docs/shortTextAnswer/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    arraySymbolicEqual
+    shortTextAnswer
   </span>
   
 
@@ -3511,11 +3520,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dev_eval_function_docs/symbolicEqual/" class="md-nav__link">
+      <a href="../../dev_eval_function_docs/arraySymbolicEqual/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    symbolicEqual
+    arraySymbolicEqual
   </span>
   
 
@@ -4310,6 +4319,15 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#entering-vectors-as-3i2j6k" class="md-nav__link">
+    <span class="md-ellipsis">
+      Entering vectors as 3i+2j+6k
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#using-constant-and-function-assumptions" class="md-nav__link">
     <span class="md-ellipsis">
       Using constant and function assumptions
@@ -4461,6 +4479,7 @@
 <p>Sets the absolute tolerance, <span class="arithmatex">\(e_a\)</span>, i.e. if the answer, <span class="arithmatex">\(x\)</span>, and response, <span class="arithmatex">\(\tilde{x}\)</span>, are numerical values then the response is considered equal to the answer if $|x-\tilde{x}| \leq e_aBy default <code>absolute_tolerance</code> is set to <code>0</code>, which means the comparison will be done with as high accuracy as possible. If either the answer or the response aren't numerical expressions this parameter is ignored.</p>
 <h4 id="complexnumbers"><code>complexNumbers</code><a class="headerlink" href="#complexnumbers" title="Permanent link">&para;</a></h4>
 <p>If you want to use <code>I</code> for the imaginary constant, set the grading parameter <code>complexNumbers</code> to True.</p>
+<p>With <code>complexNumbers</code> set to True, a number directly followed by <code>j</code> or <code>J</code> (e.g. <code>2j</code>) is also read as an imaginary number, <code>2*I</code>. Otherwise <code>2j</code> is read like <code>2i</code>: as <code>2*j</code> (or as a syntax error with <code>strict_syntax</code>), see <a href="compareExpressions/#entering-vectors-as-3i2j6k">Entering vectors as <code>3i+2j+6k</code></a>.</p>
 <h4 id="convention"><code>convention</code><a class="headerlink" href="#convention" title="Permanent link">&para;</a></h4>
 <p>Changes the implicit multiplication convention. If unset it will default to <code>equal_precedence</code>.</p>
 <p>If set to <code>implicit_higher_precedence</code> then implicit multiplication will have higher precedence than explicit multiplication, i.e. <code>1/ab</code> will be equal to <code>1/(ab)</code> and <code>1/a*b</code> will be equal to <code>(1/a)*b</code>.</p>
@@ -5230,10 +5249,13 @@ If a response are uses some custom criteria then for each of those criteria the 
 <p><span class="arithmatex">\(3\)</span></p>
 <h4 id="using-complex-numbers">Using complex numbers<a class="headerlink" href="#using-complex-numbers" title="Permanent link">&para;</a></h4>
 <p>If the parameter <code>complexNumbers</code> is set to <code>true</code> then <code>I</code> will be interpreted as the imaginary constant <span class="arithmatex">\(i\)</span>.</p>
-<p><strong>Note:</strong> When <code>i</code> is used to denote the imaginary constant, then it can end up forming reserved keywords when used with other symbols, e.g. <code>xi</code> will be interpreted as <span class="arithmatex">\(\xi\)</span> instead of <span class="arithmatex">\(x \cdot i\)</span>. To see how to avoid this kind of issue, see <a href="compareExpressions/#workiing-with-reserved-characters">Working with Reserved Characters</a>.</p>
+<p><strong>Note:</strong> When <code>i</code> is used to denote the imaginary constant, then it can end up forming reserved keywords when used with other symbols, e.g. <code>xi</code> will be interpreted as <span class="arithmatex">\(\xi\)</span> instead of <span class="arithmatex">\(x \cdot i\)</span>. To see how to avoid this kind of issue, see <a href="compareExpressions/#working-with-reserved-characters">Working with Reserved Characters</a>.</p>
 <p>In this example, <code>complexNumbers</code> is set to <code>true</code> and the answer is <code>2+I</code>. An input symbols has also been added so that <code>I</code> can be replaced with <code>i</code> or <code>j</code>.</p>
 <p>Any response that is mathematically equivalent <span class="arithmatex">\(2+i\)</span> to will be accepted, e.g. <code>2+I</code>, <code>2+(-1)^(1/2)</code>, <code>conjugate(2-I)</code>, <code>2sqrt(2)e^(I\*pi/4)+e^(I\*3\*pi/2)</code> or <code>re(2-I)-im(2-I)\*I</code>.</p>
 <p><strong>Note:</strong> If the particular way that the answer is written matter, e.g. only answers on cartesian form should be accepted, then that requires further configuration, see the example <em>Syntactical comparison</em>.</p>
+<h4 id="entering-vectors-as-3i2j6k">Entering vectors as <code>3i+2j+6k</code><a class="headerlink" href="#entering-vectors-as-3i2j6k" title="Permanent link">&para;</a></h4>
+<p>With <code>complexNumbers</code> unset (or <code>false</code>), <code>i</code>, <code>j</code> and <code>k</code> are ordinary symbols, so a vector can be written using the unit vectors <span class="arithmatex">\(\mathbf{i}\)</span>, <span class="arithmatex">\(\mathbf{j}\)</span> and <span class="arithmatex">\(\mathbf{k}\)</span>. If the answer is <code>3*i+2*j+6*k</code>, the responses <code>3i+2j+6k</code> and <code>3*i+2*j+6*k</code> are both accepted. A number directly followed by <code>j</code> or <code>J</code> is read as a multiplication, <code>2j</code> as <code>2*j</code>, in the same way as <code>2i</code> and <code>2k</code>. Input symbols for <code>i</code>, <code>j</code> and <code>k</code> can be added to show them as <span class="arithmatex">\(\mathbf{i}\)</span>, <span class="arithmatex">\(\mathbf{j}\)</span> and <span class="arithmatex">\(\mathbf{k}\)</span> in the preview.</p>
+<p>With <code>strict_syntax</code> set to <code>true</code>, implicit multiplication is not allowed, so the response must be written <code>3*i+2*j+6*k</code>. Do not set <code>complexNumbers</code> to <code>true</code> for such a question: then <code>2j</code> is read as the imaginary number <span class="arithmatex">\(2i\)</span>.</p>
 <h4 id="using-constant-and-function-assumptions">Using <code>constant</code> and <code>function</code> assumptions<a class="headerlink" href="#using-constant-and-function-assumptions" title="Permanent link">&para;</a></h4>
 <p>Examples of how to use the <code>constant</code> and <code>function</code> assumptions for symbols.</p>
 <h4 id="comparing-equalities-involving-partial-derivatives-using-the-constant-and-function-assumptions">Comparing equalities involving partial derivatives - Using the <code>constant</code> and <code>function</code> assumptions<a class="headerlink" href="#comparing-equalities-involving-partial-derivatives-using-the-constant-and-function-assumptions" title="Permanent link">&para;</a></h4>
@@ -5389,7 +5411,7 @@ For more information checkout the <a href="https://docs.sympy.org/latest/explana
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date">November 19, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date">December 3, 2026</span>
   </span>
 
     
