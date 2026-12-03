@@ -496,7 +496,7 @@ dev = ["PyTest", "PyTest-Cov", "bump2version (<1)", "sphinx (<2)", "tox"]
 
 [[package]]
 name = "evaldocsloader"
-version = "0.3.1"
+version = "0.3.2"
 description = "Mkdocs plugin for fetching, building and consolidating evaluation function documentation."
 optional = false
 python-versions = "^3.9"
@@ -514,8 +514,8 @@ ujson = "^5.10.0"
 [package.source]
 type = "git"
 url = "https://github.com/lambda-feedback/EvalDocsLoader.git"
-reference = "v0.3.1"
-resolved_reference = "366aab0c7493bca36dac8ae865bb9176b8295222"
+reference = "v0.3.2"
+resolved_reference = "a9d68a5e8fb74696fe2148f248d1f2c4b98502d7"
 
 [[package]]
 name = "frozenlist"
@@ -1802,4 +1802,4 @@ multidict = ">=4.0"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "9412558ed4878a1929ef2b061cc60e79ebd34dd94d6b62601b7544f9fe6ea685"
+content-hash = "b6e8384efe6ce5a7377afb55f1e7341788f2b905427356afa3bcb5f5b311f019"
