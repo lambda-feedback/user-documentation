@@ -1,3 +1,15 @@
+## Release 2026-12-04
+- **b1176-dynamic-grouping-preselect-students** - Let teachers select the students to include in Dynamic Grouping
+- **b1176-dynamic-grouping-preselect-students-qa-01** - Improve the student selection in Dynamic Grouping
+- **b1203-config-panel-tweaks** - Open the response area configure panel wider by default
+- **b1203-response-section** - Improve the response section of the configure panel
+- **b1203-cases-feedback** - Improve the cases in the configure panel
+- **b1203-tests** - Show test feedback as students see it
+- **b1209-matrix-test-sizes** - Fix the dimensions of new tests in Matrix and Table response areas
+- **b1210-prevent-overlapping-canvas-saves** - Prevent overlapping Canvas saves
+- **b1211-cache-public-tenant-lookup** - Improve API performance
+- **b1213-fix-intermittent-elb-502s-on-graphql** - Fix intermittent API errors
+
 ## Release 2026-11-18
 - **b1159-meq-show-scores-on-results-page** - Show MEQ module and teacher scores on the results page
 - **b1198-show-comments-to-moderate-for-open-meqs-in-moderators-recap** - Improve the MEQ moderators recap email
