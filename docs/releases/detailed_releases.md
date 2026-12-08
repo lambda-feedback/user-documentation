@@ -1,3 +1,10 @@
+## Release 2026-12-08
+- **b1201-response-area-tweaks** - Improve the layout of Table and Matrix response areas
+- **b1207-migrate-callLLM-params** - Move callLLM response areas to model tiers
+- **b1208-migrate-chatgpt-to-callllm** - Migrate chatGPT response areas to callLLM
+- **b1215-split-eval-function-sentry-errors-per-function** - Improve the error reports of evaluation functions
+- **b1216-scrub-sentry-request-data** - Improve error reporting
+
 ## Release 2026-12-04
 - **b1176-dynamic-grouping-preselect-students** - Let teachers select the students to include in Dynamic Grouping
 - **b1176-dynamic-grouping-preselect-students-qa-01** - Improve the student selection in Dynamic Grouping
