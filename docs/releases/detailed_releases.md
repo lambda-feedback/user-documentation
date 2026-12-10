@@ -1,3 +1,6 @@
+## Release 2026-12-10
+- **b1218-upgrade-node** - Upgrade Node to v24.24.0
+
 ## Release 2026-12-08
 - **b1201-response-area-tweaks** - Improve the layout of Table and Matrix response areas
 - **b1207-migrate-callLLM-params** - Move callLLM response areas to model tiers
