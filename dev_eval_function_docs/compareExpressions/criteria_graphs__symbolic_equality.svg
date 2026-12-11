@@ -34,7 +34,7 @@
 <title>criterion_3</title>
 <polygon fill="#ffffff" stroke="#212121" points="712.5,-198.99 519.5,-198.99 519.5,-162.99 712.5,-162.99 712.5,-198.99"/>
 <text xml:space="preserve" text-anchor="start" x="527.5" y="-181.59" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">response = answer_FALSE</text>
-<text xml:space="preserve" text-anchor="start" x="538.75" y="-171.49" font-family="Helvetica,sans-Serif" font-size="10.00">response is not equal toanswer.</text>
+<text xml:space="preserve" text-anchor="start" x="537.25" y="-171.49" font-family="Helvetica,sans-Serif" font-size="10.00">response is not equal to answer.</text>
 </g>
 <!-- evaluation_0&#45;&gt;criterion_3 -->
 <g id="edge2" class="edge">
@@ -47,7 +47,7 @@
 <title>criterion_4</title>
 <polygon fill="#ffffff" stroke="#212121" points="853.25,-276.99 628.75,-276.99 628.75,-236.99 853.25,-236.99 853.25,-276.99"/>
 <text xml:space="preserve" text-anchor="start" x="636.75" y="-262.59" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">response = answer_UNKNOWN</text>
-<text xml:space="preserve" text-anchor="start" x="644.62" y="-252.49" font-family="Helvetica,sans-Serif" font-size="10.00">Cannot detrmine if response is equal to</text>
+<text xml:space="preserve" text-anchor="start" x="641.62" y="-252.49" font-family="Helvetica,sans-Serif" font-size="10.00">Cannot determine if response is equal to</text>
 <text xml:space="preserve" text-anchor="start" x="722.25" y="-242.49" font-family="Helvetica,sans-Serif" font-size="10.00">answer.</text>
 </g>
 <!-- evaluation_0&#45;&gt;criterion_4 -->
@@ -83,7 +83,7 @@
 <title>criterion_2</title>
 <polygon fill="#ffffff" stroke="#212121" points="631.62,-124.99 322.38,-124.99 322.38,-84.99 631.62,-84.99 631.62,-124.99"/>
 <text xml:space="preserve" text-anchor="start" x="330.38" y="-110.59" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">response = answer_SAME_SYMBOLS_FALSE</text>
-<text xml:space="preserve" text-anchor="start" x="376.5" y="-100.49" font-family="Helvetica,sans-Serif" font-size="10.00">response does note have the same (free)</text>
+<text xml:space="preserve" text-anchor="start" x="379.5" y="-100.49" font-family="Helvetica,sans-Serif" font-size="10.00">response does not have the same (free)</text>
 <text xml:space="preserve" text-anchor="start" x="429" y="-90.49" font-family="Helvetica,sans-Serif" font-size="10.00">symbols as answer.</text>
 </g>
 <!-- evaluation_1&#45;&gt;criterion_2 -->

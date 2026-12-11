@@ -21,7 +21,7 @@
 <title>criterion_0</title>
 <polygon fill="#ffffff" stroke="#212121" points="273.25,-120.99 0,-120.99 0,-84.99 273.25,-84.99 273.25,-120.99"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-103.59" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">response = answer where x = 0_TRUE</text>
-<text xml:space="preserve" text-anchor="start" x="41.75" y="-93.49" font-family="Helvetica,sans-Serif" font-size="10.00">response = answer where x = 0is true.</text>
+<text xml:space="preserve" text-anchor="start" x="40.25" y="-93.49" font-family="Helvetica,sans-Serif" font-size="10.00">response = answer where x = 0 is true.</text>
 </g>
 <!-- evaluation_0&#45;&gt;criterion_0 -->
 <g id="edge1" class="edge">
