@@ -1,3 +1,10 @@
+## Release 2026-12-15
+- **1217-meq-graphs** - Add response-rate graphs to the MEQ overview
+- **1217-meq-toolbar** - Improve the MEQ toolbar
+- **1217-box-plots** - Show outliers in box plots
+- **b1219-skip-retries-on-forbidden-queries** - Improve error handling
+- **b1220-skip-question-locks-for-view-only-teachers** - Improve error handling for view-only teachers
+
 ## Release 2026-12-10
 - **b1218-upgrade-node** - Upgrade Node to v24.24.0
 
