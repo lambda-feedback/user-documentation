@@ -1,6 +1,39 @@
 # Major releases
 This page contains summaries; see also [detailed releases](detailed_releases.md).
 
+## 2026 Q4 new features
+
+### MEQs and teacher experience
+
+The second iteration of Module Evaluation Questionnaires (MEQs), alongside a refreshed teacher interface:
+
+- [New cross-module MEQ dashboard for teachers and admin users](https://www.lambdafeedback.com/teacher/meq) (link requires login)
+- Reminder emails for students, and recap emails for teachers and moderators
+- Improved moderation of comments
+- Improved discoverability of results
+- Upgraded teacher interface, including new module overview
+
+![MEQ dashboard showing the status, score, response rate, dates, evaluated teachers and moderation progress of each MEQ](../assets/releases/MEQ_dashboard.png)
+
+### Dynamic grouping
+
+Group students within a module based on their progress
+
+- Select subset of students to group
+- See summary and detailed views of progress in each group
+- Export as CSV
+
+The grouping algorithm is a microservice. A publication is in progress to show how the algorithm works and how it is used in teaching practice.
+
+### Response area configure panel
+
+- Response area always visible within its context while configuring
+- Wider panel with improved UI and organisation of the elements
+
+### Multiple chats per question
+
+Within a question, students can open multiple different chats with chatbot microservices.
+
 ## 2026 Q3 new features
 
 ### Teacher Set Navitation
