@@ -81,6 +81,53 @@ All of the following have been done to prevent future events:
 
 N~2, effect = 3, duration = ~0.5. Severity ~3 (SIGNIFICANT)
 
+## 2026 Sep 3rd to Oct 20th: possible access to confidential data
+
+Report date: 21st November 2026
+
+### Timeline
+
+2026 September 3rd: new feature released to include user identity when downloading response area submissions.
+
+2026 October 20th: issue was discovered, and corrected within one hour.
+
+### Analysis
+
+- Confidential data was potentially accessed
+- Evidence that users did or didn't access the confidential while it was accessible is inconclusive - neither case can be proved.
+- Users with potential access to the data: Teacher roles with access to MEQ data
+- Data affected: 190 MEQ sets, covering approximately 1,000 students.
+- Issue was discovered and solved by a developer working on the code
+
+#### Issue identified
+
+The identity of a student user who submitted an MEQ comment should be confidential. 
+
+- The web client has never displayed the identity of users associated with MEQ responses. 
+- Downloaded data files, or data on the network tab, may have provided confidential data, during the period above, under a specific set of circumstances that are not the default but can be manually triggered.
+
+#### Causes
+
+The root cause of the data management error is that the creation of MEQ in Autumn 2025 reused existing features for Problem Sets. When a new feature on Problem Sets was introduced in September 2026, both the developer and the reviewer overlooked that the feature would also affect MEQ sets.
+
+#### Evidence
+
+We have no evidence that confidential data was accessed. However, due to limited logging of teacher activity - because all data flows through a single end point, and data itself is not logged - we cannot determine exactly what data was accessed or by which users. Here we report our best attempts to investigate.
+
+During the period that data may have been accessed, the default pages accessed by teachers were the 2026-27 instances, which had no MEQ data. Therefore, the only way for a user to access confidential data would have been to change the module instance --- this is a feature that our testing showed that users rarely need, and users cannot independently find this feature in the rare case that it is needed. If a user did switch instances, they would also need to download a CSV of MEQ data from that earlier instance, or search their browser network tab.
+
+A survey by email, sent to all 122 evaluated teachers on MEQ in 2025-26, with a single-click in-email poll, yielded 7 responses. Although this sample is too small to be representative, none of the respondents had accessed confidential data: four respondents had accessed a CSV but only outside of the time period in question, and the other respondents had never accessed a CSV. 
+
+#### Summary
+
+The issue arose due to the system architecture not containing sufficient guardrails, and two developer errors, and a QA oversight, within that system. The impact is not known precisely, but we do not have evidence of confidential data being accessed. 
+
+### Actions
+
+- The issue was fixed
+- Logging was improved, to provide more visibility of data access
+- At the next opportunity, MEQ Sets will be rebuilt independently, to ensure separate data flows
+- Reported the issue here
 
 ## 2025 December 4th: Brief DB outage (Severity: LOW):
 
